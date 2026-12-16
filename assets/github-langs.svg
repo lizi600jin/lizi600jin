@@ -57,7 +57,7 @@
     <svg data-testid="lang-items" x="25">
       <g transform="translate(0, 0)">
     <text data-testid="lang-name" x="2" y="15" class="lang-name">C</text>
-    <text x="215" y="34" class="lang-name">52.81%</text>
+    <text x="215" y="34" class="lang-name">52.66%</text>
     <svg width="205">
       <rect rx="5" ry="5" x="0" y="25" width="205" height="8" fill="#ddd"></rect>
       <rect
@@ -65,13 +65,13 @@
         fill="#555555"
         rx="5" ry="5" x="0" y="25"
         data-testid="lang-progress"
-        width="52.81%"
+        width="52.66%"
       >
       </rect>
     </svg>
   </g><g transform="translate(0, 40)">
     <text data-testid="lang-name" x="2" y="15" class="lang-name">JavaScript</text>
-    <text x="215" y="34" class="lang-name">17.91%</text>
+    <text x="215" y="34" class="lang-name">17.96%</text>
     <svg width="205">
       <rect rx="5" ry="5" x="0" y="25" width="205" height="8" fill="#ddd"></rect>
       <rect
@@ -79,7 +79,7 @@
         fill="#f1e05a"
         rx="5" ry="5" x="0" y="25"
         data-testid="lang-progress"
-        width="17.91%"
+        width="17.96%"
       >
       </rect>
     </svg>
@@ -99,7 +99,7 @@
     </svg>
   </g><g transform="translate(0, 120)">
     <text data-testid="lang-name" x="2" y="15" class="lang-name">Shell</text>
-    <text x="215" y="34" class="lang-name">9.09%</text>
+    <text x="215" y="34" class="lang-name">9.22%</text>
     <svg width="205">
       <rect rx="5" ry="5" x="0" y="25" width="205" height="8" fill="#ddd"></rect>
       <rect
@@ -107,13 +107,13 @@
         fill="#89e051"
         rx="5" ry="5" x="0" y="25"
         data-testid="lang-progress"
-        width="9.09%"
+        width="9.22%"
       >
       </rect>
     </svg>
   </g><g transform="translate(0, 160)">
     <text data-testid="lang-name" x="2" y="15" class="lang-name">C++</text>
-    <text x="215" y="34" class="lang-name">7.90%</text>
+    <text x="215" y="34" class="lang-name">7.88%</text>
     <svg width="205">
       <rect rx="5" ry="5" x="0" y="25" width="205" height="8" fill="#ddd"></rect>
       <rect
@@ -121,13 +121,13 @@
         fill="#f34b7d"
         rx="5" ry="5" x="0" y="25"
         data-testid="lang-progress"
-        width="7.9%"
+        width="7.88%"
       >
       </rect>
     </svg>
   </g><g transform="translate(0, 200)">
     <text data-testid="lang-name" x="2" y="15" class="lang-name">Objective-C</text>
-    <text x="215" y="34" class="lang-name">2.58%</text>
+    <text x="215" y="34" class="lang-name">2.57%</text>
     <svg width="205">
       <rect rx="5" ry="5" x="0" y="25" width="205" height="8" fill="#ddd"></rect>
       <rect
@@ -135,7 +135,7 @@
         fill="#438eff"
         rx="5" ry="5" x="0" y="25"
         data-testid="lang-progress"
-        width="2.58%"
+        width="2.57%"
       >
       </rect>
     </svg>
